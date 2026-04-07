@@ -1,0 +1,10 @@
+.topbar{
+    display: flex;/* ativa a flexbox */
+    justify-content: space-between;/* separa logo e menu */
+    align-items: center;/* alinha verticalmente */
+    padding: 12px 16px; background: #2b6cb0;color: #fff;
+}
+
+.menu{display: flex; gap: 16px;}/* espaça os links */
+
+.menu a{color: #fff; text-decoration: none;}
